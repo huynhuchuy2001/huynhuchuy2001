@@ -6,7 +6,8 @@
 
 <p align="center">
   <a href="https://my-portfolio-hyuez.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.tonesvibe"><b>Tones Vibe on Google Play</b></a> &nbsp;·&nbsp;
+  <a href="https://apps.apple.com/app/tones-vibe/id6834667921"><b>Tones Vibe on the App Store</b></a> &nbsp;·&nbsp;
+  <a href="https://play.google.com/store/apps/details?id=com.tonesvibe"><b>Google Play</b></a> &nbsp;·&nbsp;
   <a href="mailto:huynhduchuy2001@gmail.com"><b>Email</b></a>
 </p>
 
@@ -23,7 +24,7 @@
         <li><b>Vibe Match and Feed planner</b> to keep a whole feed on one tone</li>
         <li><b>Recipes</b> you can share by QR code</li>
       </ul>
-      <p>Expo, TypeScript, Skia, Reanimated. <a href="https://play.google.com/store/apps/details?id=com.tonesvibe">Get it on Google Play</a>. App Store coming soon.</p>
+      <p>Expo, TypeScript, Skia, Reanimated. Get it on the <a href="https://apps.apple.com/app/tones-vibe/id6834667921">App Store</a> or <a href="https://play.google.com/store/apps/details?id=com.tonesvibe">Google Play</a>.</p>
     </td>
   </tr>
 </table>
