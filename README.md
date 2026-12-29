@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://my-portfolio-hyuez.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://the-archive-zeta-red.vercel.app/"><b>The Archive</b></a> &nbsp;·&nbsp;
   <a href="https://apps.apple.com/app/tones-vibe/id6834667921"><b>Tones Vibe on the App Store</b></a> &nbsp;·&nbsp;
   <a href="https://play.google.com/store/apps/details?id=com.tonesvibe"><b>Google Play</b></a> &nbsp;·&nbsp;
   <a href="mailto:huynhduchuy2001@gmail.com"><b>Email</b></a>
