@@ -2,7 +2,7 @@
 
 <h2 align="center">Xin chào, I'm Huỳnh Đức Huy</h2>
 
-<p align="center">Mobile developer in Việt Nam with 4 years of React Native on iOS and Android.<br>By day I work on a super app. After hours I make a film photo editor called Tones Vibe.</p>
+<p align="center">Mobile developer in Việt Nam with 5 years of React Native on iOS and Android.<br>By day I work on a super app. After hours I make a film photo editor called Tones Vibe.</p>
 
 <p align="center">
   <a href="https://my-portfolio-hyuez.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
